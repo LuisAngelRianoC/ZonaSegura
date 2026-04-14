@@ -1,5 +1,4 @@
-import { Box, Button, TextField, Typography, IconButton } from "@mui/material";
-import { ArrowBack } from "@mui/icons-material";
+import { Box, Button, TextField, Typography } from "@mui/material";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { homeStyles } from "../styles/homeStyles";
@@ -40,22 +39,6 @@ export default function NameEntry() {
       }}
       style={homeStyles.backgroundStyle(bgImage)}
     >
-      <IconButton
-        onClick={() => navigate("/")}
-        sx={{
-          position: "absolute",
-          top: 20,
-          left: 20,
-          backgroundColor: "rgba(255, 255, 255, 0.2)",
-          color: "#fff",
-          zIndex: 10,
-          "&:hover": {
-            backgroundColor: "rgba(255, 255, 255, 0.3)",
-          },
-        }}
-      >
-        <ArrowBack />
-      </IconButton>
 
       {/* White Panel */}
       <Box
